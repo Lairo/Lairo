@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Kiril 👋
 
-<!--
-**Lairo/Lairo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Computer Science graduate focusing on **C# and .NET development**.
 
-Here are some ideas to get you started:
+Currently building small tools and applications to strengthen practical programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+• Ability Haste Calculator (C#, WPF)  
+Desktop application calculating ability cooldown values.
+
+• Ziggs Demolition Threshold Calculator (C#)  
+Small console utility calculating turret execution thresholds.
+
+• Shop Inventory Console App (C#) *(in progress)*  
+Console-based product management application.
+
+## Tech I Work With
+
+C#, .NET, WPF, SQL, HTML, CSS, Git
+
+## GitHub
+
+github.com/Lairo
